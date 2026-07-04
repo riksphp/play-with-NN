@@ -2,6 +2,9 @@
 
 4 interactive browser experiments that visually prove core neural network concepts. Built from scratch with no ML frameworks — just raw math running live in your browser.
 
+## Play Online
+https://rishi-eagv5-s1.netlify.app/
+
 ## Experiments
 
 **S1-1: Can a computer learn to draw a circle?**
